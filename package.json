@@ -1,0 +1,18 @@
+{
+  "name": "sk-ai-designer",
+  "version": "1.0.0",
+  "private": true,
+  "description": "SK AI Designer - an AI-powered UI/layout designer",
+  "workspaces": [
+    "server",
+    "client"
+  ],
+  "scripts": {
+    "dev": "concurrently -n server,client -c blue,green \"npm run dev -w server\" \"npm run dev -w client\"",
+    "build": "npm run build -w client",
+    "start": "npm run start -w server"
+  },
+  "devDependencies": {
+    "concurrently": "^9.1.0"
+  }
+}
